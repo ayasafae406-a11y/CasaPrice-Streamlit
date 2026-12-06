@@ -1,0 +1,8 @@
+# Match the environment used to serialize the scikit-learn pipeline.
+# Python 3.13 recommended (see runtime.txt).
+streamlit==1.67.0
+scikit-learn==1.8.0
+pandas==2.2.3
+numpy==2.3.5
+scipy==1.17.0
+joblib==1.5.3
